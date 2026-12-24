@@ -376,6 +376,15 @@ src_libdrivers_la_SOURCES += \
 	src/hardware/ftdi-la/protocol.c \
 	src/hardware/ftdi-la/api.c
 endif
+
+if HW_HANTEK_LA5034
+src_libdrivers_la_SOURCES += \
+	src/hardware/hantek-la5034/protocol.h \
+	src/hardware/hantek-la5034/trigger_spec.h \
+	src/hardware/hantek-la5034/trigger_spec.c \
+	src/hardware/hantek-la5034/protocol.c \
+	src/hardware/hantek-la5034/api.c
+endif
 if HW_FX2LAFW
 src_libdrivers_la_SOURCES += \
 	src/hardware/fx2lafw/protocol.h \
